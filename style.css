@@ -1,0 +1,388 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: black;
+    background-color: #f7f7f7;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 5vw;
+    padding: 4vw 6vw;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 4vw;
+    font-size: 1.3vw;
+    white-space: nowrap;
+}
+
+.help-btn {
+    background: #75BF7A;
+    padding: 0.7vw 1.4vw;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.3vw;
+    white-space: nowrap;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4vw;
+    align-items: center;
+}
+
+
+.hero-text {
+    text-align: left;
+    width: 100%;
+    padding: 0;
+}
+
+
+.hero-text h1 {
+    font-size: 4vw;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    display: block;
+    text-align: left;
+}
+
+.hero-text p {
+    font-size: 1.2vw;
+    opacity: .7;
+    max-width: 80%;
+    margin: 1vw 0;
+}
+
+.download-buttons {
+    margin-top: 2vw;
+    display: flex;
+    justify-content: flex-start;
+    gap: 2vw;
+}
+
+
+
+.btn {
+    width: 15vw;       
+    padding: 1vw 1.5vw;
+    border: 2px solid black;
+    border-radius: .6vw;
+    font-size: 1.2vw;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    text-align: center;
+}
+
+
+.btn img {
+    width: 2.2vw;
+    height: 2.2vw;
+    object-fit: contain;
+}
+
+
+.hero-image img {
+    width: 100%;
+    max-width: 550px;
+    display: block;
+}
+
+
+.cta-box {
+    background: #75BF7A;
+    padding: 2.5vw;
+    border-radius: 1vw;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2vw;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cta-text {
+    font-size: 1.4vw;
+    min-width: 200px;
+}
+
+.phone-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 1.4vw;
+    font-size: 1.2vw;
+    border: none;
+    border-radius: .6vw;
+}
+
+.apply-btn {
+    background: #000;
+    color: white;
+    padding: 1.4vw 3vw;
+    font-size: 1.2vw;
+    border-radius: .6vw;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.hero,
+.cta-box,
+.header {
+    width: 100%;
+}
+
+
+
+.how-wrapper {
+    padding: 4vw 6vw;
+    display: flex;
+    flex-direction: column;
+    gap: 4vw;
+    align-items: center;
+}
+
+h1 {
+    font-size: clamp(22px, 3.5vw, 42px);
+    font-weight: 700;
+}
+
+.green-text {
+    color: #75BF7A;
+}
+
+.subtitle {
+    max-width: 600px;
+    opacity: 0.6;
+    font-size: clamp(12px, 1.2vw, 18px);
+    line-height: 1.5;
+    text-align: center;
+}
+
+
+.how-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    width: 100%;
+    align-items: center;
+    gap: clamp(20px, 4vw, 60px);
+}
+
+
+.center-circle {
+    width: clamp(180px, 25vw, 330px);
+    height: clamp(180px, 25vw, 330px);
+    background: #6ec17d;
+    border-radius: 50%;
+}
+
+.side-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(20px, 6vw, 80px);
+    align-items: center;
+}
+
+.step {
+    max-width: clamp(160px, 25vw, 260px);
+    text-align: center;
+}
+
+.step-number {
+    width: clamp(40px, 4vw, 60px);
+    height: clamp(40px, 4vw, 60px);
+    min-width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: clamp(12px, 1.4vw, 20px);
+}
+
+.step-title {
+    font-weight: 700;
+    margin-top: 1vw;
+    font-size: clamp(14px, 1.2vw, 20px);
+}
+
+.step-desc {
+    opacity: .6;
+    font-size: clamp(12px, 1vw, 16px);
+    line-height: 1.4;
+}
+
+
+.dots {
+    display: flex;
+    gap: .7vw;
+    margin-top: 2vw;
+}
+
+.dot {
+    width: .8vw;
+    height: .8vw;
+    background: #c6e8c8;
+    border-radius: 50%;
+}
+
+.benefits-wrapper {
+    padding: 4vw 6vw;
+    display: flex;
+    flex-direction: column;
+    gap: 3vw;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3.5vw;
+    margin-bottom: 2vw;
+}
+
+.green {
+    color: #6ec17d;
+}
+
+.benefit-card {
+    background: white;
+    border-radius: 1.2vw;
+    padding: 2.5vw;
+    display: flex;
+    gap: 3vw;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.benefit-number {
+    font-size: 4vw;
+    color: #6ec17d;
+    font-weight: 700;
+    min-width: 100px;
+}
+
+.benefit-text {
+    flex: 1;
+    min-width: 200px;
+}
+
+.benefit-title {
+    font-size: 1.7vw;
+    font-weight: bold;
+    margin-bottom: 1vw;
+}
+
+.benefit-desc {
+    font-size: 1.1vw;
+    opacity: .7;
+    line-height: 1.4;
+    max-width: 90%;
+}
+
+.benefit-img {
+    width: 22vw;
+    max-width: 350px;
+    min-width: 180px;
+}
+
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px 5vw;
+    background: #f7f7f7;
+    gap: 5px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+
+.footer-section {
+    flex: 1 1 250px;   
+    min-width: 220px;
+}
+
+
+.logo img {
+    width: 130px;
+    height: auto;
+}
+
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: fit-content;
+     margin-bottom: 0 !important;   
+    white-space: nowrap;    
+}
+
+.btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    background: white;
+    color: #47b37b;
+    width: 100%;
+}
+
+
+.footer,
+.footer-section,
+.footer-bottom {
+    overflow: hidden;
+}
+
+.download-buttons {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;     
+    gap: 4px;       
+           
+}
+
